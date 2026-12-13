@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="offline-pdf-toolkit — Merge, split, rotate, reorder, watermark, number and compress PDFs entirely in the browser — no upload, no account, no server, works offline." width="100%">
+  <img src="assets/readme/card.svg" alt="offline-pdf-toolkit: Merge, split, rotate, reorder, watermark, number and compress PDFs entirely in the browser - no upload, no account, no server, works offline." width="100%">
 </p>
 <!-- visual:end -->
 
